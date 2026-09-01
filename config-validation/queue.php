@@ -12,9 +12,11 @@ return [
 
     Rule::make('connections.database')->rules(['array']),
     Rule::make('connections.database.driver')->rules(['string']),
+    Rule::make('connections.database.connection')->rules(['string', 'nullable']),
     Rule::make('connections.database.table')->rules(['string']),
     Rule::make('connections.database.queue')->rules(['string']),
     Rule::make('connections.database.retry_after')->rules(['integer']),
+    Rule::make('connections.database.after_commit')->rules(['bool']),
 
     Rule::make('connections.beanstalkd')->rules(['array']),
     Rule::make('connections.beanstalkd.driver')->rules(['string']),
@@ -22,6 +24,7 @@ return [
     Rule::make('connections.beanstalkd.queue')->rules(['string']),
     Rule::make('connections.beanstalkd.retry_after')->rules(['integer']),
     Rule::make('connections.beanstalkd.block_for')->rules(['integer']),
+    Rule::make('connections.beanstalkd.after_commit')->rules(['bool']),
 
     Rule::make('connections.sqs')->rules(['array']),
     Rule::make('connections.sqs.driver')->rules(['string']),
@@ -31,6 +34,7 @@ return [
     Rule::make('connections.sqs.queue')->rules(['string']),
     Rule::make('connections.sqs.suffix')->rules(['string', 'nullable']),
     Rule::make('connections.sqs.region')->rules(['string']),
+    Rule::make('connections.sqs.after_commit')->rules(['bool']),
 
     Rule::make('connections.redis')->rules(['array']),
     Rule::make('connections.redis.driver')->rules(['string']),
@@ -38,6 +42,17 @@ return [
     Rule::make('connections.redis.queue')->rules(['string']),
     Rule::make('connections.redis.retry_after')->rules(['integer', 'nullable']),
     Rule::make('connections.redis.block_for')->rules(['integer', 'nullable']),
+    Rule::make('connections.redis.after_commit')->rules(['bool']),
+
+    Rule::make('connections.deferred')->rules(['array']),
+    Rule::make('connections.deferred.driver')->rules(['string']),
+
+    Rule::make('connections.background')->rules(['array']),
+    Rule::make('connections.background.driver')->rules(['string']),
+
+    Rule::make('batching')->rules(['array']),
+    Rule::make('batching.database')->rules(['string']),
+    Rule::make('batching.table')->rules(['string']),
 
     Rule::make('failed')->rules(['array']),
     Rule::make('failed.driver')->rules(['string']),

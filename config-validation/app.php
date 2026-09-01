@@ -11,19 +11,19 @@ return [
 
     Rule::make('url')->rules(['url']),
 
-    Rule::make('asset_url')->rules(['url', 'nullable']),
-
     Rule::make('timezone')->rules(['string']),
 
     Rule::make('locale')->rules(['string']),
 
-    Rule::make('faker_locale')->rules(['string']),
+    Rule::make('fallback_locale')->rules(['string']),
 
-    Rule::make('key')->rules(['string']),
+    Rule::make('faker_locale')->rules(['string']),
 
     Rule::make('cipher')->rules(['string']),
 
-    Rule::make('providers')->rules(['array']),
+    Rule::make('key')->rules(['string']),
 
-    Rule::make('aliases')->rules(['array']),
+    Rule::make('previous_keys')->rules(['array']),
+
+    Rule::make('maintenance')->rules(['array']),
 ];

@@ -6,18 +6,18 @@ return [
     Rule::make('default')->rules(['string', 'in:apc,array,database,file,memcached,redis,dynamodb']),
 
     Rule::make('stores')->rules(['array']),
-
+    /*
     Rule::make('stores.apc')->rules(['array']),
     Rule::make('stores.apc.driver')->rules(['string']),
-
+    */
     Rule::make('stores.array')->rules(['array']),
     Rule::make('stores.array.driver')->rules(['string']),
     Rule::make('stores.array.serialize')->rules(['bool']),
 
     Rule::make('stores.database')->rules(['array']),
     Rule::make('stores.database.driver')->rules(['string']),
-    Rule::make('stores.database.table')->rules(['string']),
     Rule::make('stores.database.connection')->rules(['string', 'nullable']),
+    Rule::make('stores.database.table')->rules(['string']),
 
     Rule::make('stores.file')->rules(['array']),
     Rule::make('stores.file.driver')->rules(['string']),

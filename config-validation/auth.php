@@ -17,6 +17,7 @@ return [
 
     Rule::make('guards.web.provider')->rules(['string']),
 
+    /*
     Rule::make('guards.api')->rules(['array']),
 
     Rule::make('guards.api.driver')->rules(['string']),
@@ -24,6 +25,7 @@ return [
     Rule::make('guards.api.provider')->rules(['string']),
 
     Rule::make('guards.api.hash')->rules(['bool']),
+    */
 
     Rule::make('providers')->rules(['array']),
 

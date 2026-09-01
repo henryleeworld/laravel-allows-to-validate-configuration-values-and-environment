@@ -1,4 +1,4 @@
-# Laravel 10 允許驗證環境設定值
+# Laravel 12 允許驗證環境設定值
 
 引入 ashallendesign 的 laravel-config-validator 套件來擴增允許驗證環境設定值，允許使用 Artisan 指令驗證環境設定值，以便可以確保設定了正確的環境設定值，還允許相對輕鬆地編寫複雜的規則。
 
@@ -24,5 +24,5 @@ $ php artisan config:validate
 ----
 
 ## 畫面截圖
-![](https://i.imgur.com/ieMUraa.png)
+![](https://i.imgur.com/yH9Wykh.png)
 > 使用 Artisan 指令驗證環境設定值

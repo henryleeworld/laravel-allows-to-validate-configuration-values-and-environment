@@ -32,4 +32,6 @@ return [
     Rule::make('http_only')->rules(['bool']),
 
     Rule::make('same_site')->rules(['string', 'nullable', 'in:lax,strict,none']),
+
+    Rule::make('partitioned')->rules(['bool']),
 ];
