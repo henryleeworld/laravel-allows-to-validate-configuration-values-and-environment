@@ -34,4 +34,6 @@ return [
     Rule::make('same_site')->rules(['string', 'nullable', 'in:lax,strict,none']),
 
     Rule::make('partitioned')->rules(['bool']),
+
+    Rule::make('serialization')->rules(['string']),
 ];

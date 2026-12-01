@@ -27,8 +27,14 @@ return [
     Rule::make('channels.daily.driver')->rules(['string']),
     Rule::make('channels.daily.path')->rules(['string']),
     Rule::make('channels.daily.level')->rules(['string']),
-    Rule::make('channels.daily.days')->rules(['integer']),
     Rule::make('channels.daily.replace_placeholders')->rules(['bool']),
+
+    Rule::make('channels.monthly')->rules(['array']),
+    Rule::make('channels.monthly.driver')->rules(['string']),
+    Rule::make('channels.monthly.path')->rules(['string']),
+    Rule::make('channels.monthly.level')->rules(['string']),
+    Rule::make('channels.monthly.max_files')->rules(['integer']),
+    Rule::make('channels.monthly.replace_placeholders')->rules(['bool']),
 
     Rule::make('channels.slack')->rules(['array']),
     Rule::make('channels.slack.driver')->rules(['string']),

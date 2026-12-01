@@ -22,6 +22,12 @@ return [
     Rule::make('stores.file')->rules(['array']),
     Rule::make('stores.file.driver')->rules(['string']),
     Rule::make('stores.file.path')->rules(['string']),
+    Rule::make('stores.file.lock_path')->rules(['string']),	
+
+    Rule::make('stores.storage')->rules(['array']),
+    Rule::make('stores.storage.driver')->rules(['string']),
+    Rule::make('stores.storage.disk')->rules(['string', 'nullable']),
+    Rule::make('stores.storage.path')->rules(['string']),
 
     Rule::make('stores.memcached')->rules(['array']),
     Rule::make('stores.memcached.driver')->rules(['string']),
